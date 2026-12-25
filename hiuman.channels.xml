@@ -144,11 +144,7 @@
   <channel id="TV4">1:0:1:3393:3390:71:820000:0:0:0:</channel> <!-- TV 4 -->
   <channel id="TV6">1:0:1:3394:3390:71:820000:0:0:0:</channel> <!-- TV 6 -->
   <channel id="Puls">1:0:1:13F1:5DC:13E:820000:0:0:0:</channel> <!-- TV Puls -->
-  <channel id="Puls">1:0:1F:6:2:2268:EEEE0000:0:0:0:</channel> <!-- TV Puls -->
-  <channel id="Puls">1:0:1:3D66:2C88:13E:820000:0:0:0:</channel> <!-- TV Puls -->
-  <channel id="Puls-2">1:0:1:3D5E:2C88:13E:820000:0:0:0:</channel> <!-- TV Puls 2 -->
   <channel id="Puls-2">1:0:1:13F2:5DC:13E:820000:0:0:0:</channel> <!-- TV Puls 2 -->
-  <channel id="Puls-2">1:0:1F:18:2:2268:EEEE0000:0:0:0:</channel> <!-- TV Puls 2 -->
   <channel id="TV-Trwam">1:0:19:1090:3EE:1:C00000:0:0:0:</channel> <!-- TV Trwam -->
   <channel id="TVN">1:0:19:3DCD:640:13E:820000:0:0:0:</channel> <!-- TVN -->
   <channel id="TVN-Siedem">1:0:19:3DD3:640:13E:820000:0:0:0:</channel> <!-- TVN 7 -->
